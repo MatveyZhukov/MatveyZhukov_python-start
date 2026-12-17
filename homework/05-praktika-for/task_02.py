@@ -30,3 +30,15 @@
 #   Итого в 1 раз
 
 # Решение
+
+stages = int(input())
+
+initial_product = 1  # начальное значение для произведения
+
+for _ in range(stages):
+    k = int(input())
+    initial_product *= k
+
+print(f"Итого в {initial_product} раз")
+
+

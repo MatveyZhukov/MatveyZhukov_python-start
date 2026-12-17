@@ -35,3 +35,19 @@
 #   Холоднее всего: -10 (день 3)
 
 # Решение
+
+
+quantity_days = int(input())
+
+min_temp = int(input())
+min_day = 1
+
+for day in range(2, quantity_days + 1):
+    temp = int(input())
+    if temp < min_temp:
+        min_temp = temp
+        min_day = day
+
+print(f"Холоднее всего: {min_temp} (день {min_day})")
+
+

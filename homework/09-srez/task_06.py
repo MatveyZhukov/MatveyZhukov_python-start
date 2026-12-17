@@ -29,3 +29,12 @@
 #   С конца:
 
 # Решение
+
+trainings = input()
+
+slice_days = slice(None, None, 2)
+slice_string = slice(None, None, -1)
+
+print(f"Через день: {trainings[slice_days]}")
+print(f"С конца: {trainings[slice_string]}")
+

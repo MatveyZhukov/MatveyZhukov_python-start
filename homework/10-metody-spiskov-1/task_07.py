@@ -39,3 +39,21 @@
 #   Всего: 1
 
 # Решение
+
+count_first = int(input())
+first_branch = []
+for i in range(count_first):
+    first_branch.append(int(input()))
+
+count_second = int(input())
+second_branch = []
+for s in range(count_second):
+    second_branch.append(int(input()))
+
+all_items = first_branch.copy()
+all_items.extend(second_branch)
+
+print(all_items)
+print(f"Всего: {len(all_items)}")
+
+

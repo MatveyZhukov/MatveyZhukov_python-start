@@ -46,3 +46,19 @@
 #   [70]
 
 # Решение
+
+number_prices = int(input())
+prices = []
+
+for i in range(number_prices):
+    prices.append(int(input()))
+
+new_price = int(input())
+
+insert_index = 0
+while insert_index < len(prices) and prices[insert_index] < new_price:
+    insert_index += 1
+
+prices.insert(insert_index, new_price)
+
+print(prices)

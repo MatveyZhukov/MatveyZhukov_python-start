@@ -32,3 +32,12 @@
 #   4) d
 
 # Решение
+
+empty_list = []
+for i in range(4):
+    empty_list.append(input())
+
+for index, name in enumerate(empty_list, start=1):
+    print(f"{index}) {name}")
+
+    

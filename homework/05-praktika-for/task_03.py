@@ -34,3 +34,16 @@
 #   Пятёрок: 0
 
 # Решение
+
+n = int(input())
+count_fives = 0
+
+for i in range(n):
+    grade = int(input())
+
+    if grade == 5:
+        count_fives += 1
+
+print(f"Пятёрок: {count_fives}")
+
+

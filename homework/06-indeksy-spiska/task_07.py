@@ -41,3 +41,16 @@
 #   Повторов подряд: 5
 
 # Решение
+
+empty_list = []
+for i in range(6):
+    empty_list.append(int(input()))
+
+count = 0
+for i in range(5):
+    if empty_list[i] == empty_list[i + 1]:
+        count += 1
+
+print(f"Повторов подряд: {count}")
+
+

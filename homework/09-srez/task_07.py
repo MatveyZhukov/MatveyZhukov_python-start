@@ -30,3 +30,15 @@
 #   
 
 # Решение
+
+number_string = int(input())
+
+for _ in range(number_string):
+    line = input()
+    
+    start_time = line[0:5]
+    end_time = line[6:11]
+    room = line[12:]
+    
+    print(f"{room}: начало {start_time}, конец {end_time}")
+

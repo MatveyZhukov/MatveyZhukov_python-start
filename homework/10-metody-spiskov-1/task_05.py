@@ -22,3 +22,14 @@
 #   Черновик: ['Математика', 'Физика', 'История', 'Химия']
 
 # Решение
+
+main_schedule = ["Математика", "Физика", "История"]
+
+extra_lesson = input()
+
+draft_schedule = main_schedule.copy()
+draft_schedule.append(extra_lesson)
+
+print(f"Основное: {main_schedule}")
+print(f"Черновик: {draft_schedule}")
+

@@ -20,3 +20,10 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+
+numbers = [1041, 1042, 1043]
+
+urgent_order = int(input())
+numbers.insert(0, urgent_order)
+print(numbers)
+

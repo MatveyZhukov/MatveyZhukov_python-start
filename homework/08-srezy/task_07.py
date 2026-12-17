@@ -38,3 +38,12 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+
+empty_list = []
+for i in range(5):
+    empty_list.append(int(input()))
+
+middle_scores = empty_list[1:-1]
+average = sum(middle_scores) / len(middle_scores)
+
+print(f"Итоговая оценка: {average:.2f}")

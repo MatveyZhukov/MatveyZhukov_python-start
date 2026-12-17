@@ -32,3 +32,10 @@
 #   Всего: 8 км
 
 # Решение
+
+a = int(input())
+d = int(input())
+n = int(input())
+
+total = sum(range(a, a + n * d, d))
+print(f"Всего: {total} км")

@@ -32,3 +32,15 @@
 #   Товаров: 1
 
 # Решение
+
+empty_list = []
+
+while True:
+    item = input()
+    if item == "хватит":
+        break
+    empty_list.append(item)
+
+print(empty_list)
+print(f"Товаров: {len(empty_list)}")
+

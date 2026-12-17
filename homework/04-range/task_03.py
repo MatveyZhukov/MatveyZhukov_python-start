@@ -32,3 +32,10 @@
 #   [10, 20, 30]
 
 # Решение
+
+start = int(input())
+border = int(input())
+step = int(input())
+
+labels = list(range(start, border, step))
+print(labels)

@@ -26,3 +26,9 @@
 #   Призёры: XYZ
 
 # Решение
+
+results = input()
+
+string_slice = results[slice(3)]
+print(f"Призёры: {string_slice}")
+

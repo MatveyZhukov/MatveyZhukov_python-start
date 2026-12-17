@@ -36,3 +36,12 @@
 #   7
 
 # Решение
+
+empty_list = []
+
+for i in range(5):
+    empty_list.append(int(input()))
+
+for s in range(4, -1, -1):
+    print(empty_list[s])
+

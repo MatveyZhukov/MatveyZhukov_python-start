@@ -32,3 +32,11 @@
 #   3: 5
 
 # Решение
+
+empty_list = []
+for i in range(4):
+    empty_list.append(int(input()))
+
+for s in range(4):
+    print(f"{s}: {empty_list[s]}")
+

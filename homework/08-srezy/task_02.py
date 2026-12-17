@@ -30,3 +30,10 @@
 #   [1, 1]
 
 # Решение
+
+empty_list = []
+for i in range(6):
+    empty_list.append(int(input()))
+
+print(empty_list[-2:])
+

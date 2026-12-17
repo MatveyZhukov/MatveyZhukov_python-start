@@ -32,3 +32,10 @@
 #   [9, 7, 5, 3]
 
 # Решение
+
+empty_list = []
+for i in range(7):
+    empty_list.append(int(input()))
+
+print(empty_list[::2])
+

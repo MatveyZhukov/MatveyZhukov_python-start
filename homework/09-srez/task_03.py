@@ -41,3 +41,18 @@
 #   [8, 6, 4]
 
 # Решение
+
+
+start = int(input())
+stop = int(input())
+step = int(input())
+data = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+string_slice = slice(start, stop, step)
+
+print(f"start: {s.start}")
+print(f"stop: {s.stop}")
+print(f"step: {s.step}")
+
+print(data[s])
+

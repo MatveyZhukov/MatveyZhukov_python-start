@@ -30,3 +30,17 @@
 #   Сумма: 3
 
 # Решение
+
+
+empty_list = []
+for i in range(6):
+    empty_list.append(int(input()))
+
+total = 0
+for i in range(6):
+    if i % 2 == 0:
+        total += empty_list[i]
+
+print(f"Сумма: {total}")
+
+

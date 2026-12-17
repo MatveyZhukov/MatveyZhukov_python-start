@@ -33,3 +33,15 @@
 #   Сумма чётных: 0
 
 # Решение
+
+quantity_orders = int(input())
+total_even = 0
+
+for _ in range(quantity_orders):
+    amount = int(input())
+
+    if amount % 2 == 0:
+        total_even += amount
+
+print(f"Сумма чётных: {total_even}")
+
