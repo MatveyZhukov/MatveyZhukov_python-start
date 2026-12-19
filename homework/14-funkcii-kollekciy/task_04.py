@@ -32,3 +32,18 @@
 #   Жары не было
 
 # Решение
+
+number_days = int(input())
+empty_list = []
+
+for i in range(number_days):
+    empty_list.append(int(input()))
+
+above_30 = [t > 30 for t in empty_list]
+
+if any(above_30):
+    print("Жара была")
+else:
+    print("Жары не было")
+
+

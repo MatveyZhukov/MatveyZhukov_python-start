@@ -33,3 +33,12 @@
 #   Троек: 0
 
 # Решение
+
+quantity = int(input())
+empty_list = []
+for i in range(quantity):
+    empty_list.append(int(input()))
+
+count_threes = empty_list.count(3)
+print(f"Троек: {count_threes}")
+

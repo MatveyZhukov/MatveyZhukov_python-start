@@ -30,3 +30,15 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+
+number_results = int(input())
+empty_list = []
+
+for i in range(number_results):
+    empty_list.append(int(input()))
+three_best = sorted(empty_list, reverse=True)[:3]
+
+print(f"Лучшие: {three_best}")
+print(f"Исходный: {empty_list}")
+
+

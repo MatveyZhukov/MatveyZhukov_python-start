@@ -28,3 +28,15 @@
 #   Позиция: 1
 
 # Решение
+
+number_items = int(input())
+empty_list = []
+
+for i in range(number_items):
+    empty_list.append(input())
+target = input()
+
+position = empty_list.index(target) + 1
+print(f"Позиция: {position}")
+
+

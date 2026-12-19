@@ -26,3 +26,11 @@
 #   В наличии: 1
 
 # Решение
+
+product_stock = int(input())
+
+if product_stock:
+    print(f"В наличии: {product_stock}")
+else:
+    print("Товар закончился")
+

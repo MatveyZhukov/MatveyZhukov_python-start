@@ -34,3 +34,15 @@
 #   Пятёрок: 0
 
 # Решение
+
+number_ratings = int(input())
+empty_list = []
+
+for i in range(number_ratings):
+    empty_list.append(int(input()))
+
+is_five = [g == 5 for g in empty_list]
+count_fives = sum(is_five)
+
+print(f"Пятёрок: {count_fives}")
+

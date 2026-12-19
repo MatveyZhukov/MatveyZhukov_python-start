@@ -30,3 +30,13 @@
 #   Общий вес: 0.00 кг
 
 # Решение
+
+number_luggage_pieces = int(input())
+total_weight = 0.0
+
+for i in range(number_luggage_pieces):
+    weight = float(input())
+    total_weight += weight
+
+print(f"Общий вес: {total_weight:.2f} кг")
+

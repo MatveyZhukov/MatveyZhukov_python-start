@@ -20,3 +20,13 @@
 #   Доступ закрыт
 
 # Решение
+
+allowed_users = ["admin", "olga", "ivan"]
+name = input()
+
+if name not in allowed_users:
+    print("Доступ закрыт")
+else:
+    print("Добро пожаловать")
+
+

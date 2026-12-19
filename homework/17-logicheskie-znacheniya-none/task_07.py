@@ -30,3 +30,15 @@
 #   Обычная очередь
 
 # Решение
+
+number_orders = int(input())
+empty_list = []
+
+for i in range(number_orders):
+    empty_list.append(input())
+
+if empty_list and empty_list[0] == "срочно":
+    print("Начать со срочного")
+else:
+    print("Обычная очередь")
+

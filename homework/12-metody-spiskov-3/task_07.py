@@ -35,3 +35,24 @@
 #   a == b: False
 
 # Решение
+
+number_of_numbers = int(input())
+empty_list_a = []
+
+for i in range(number_of_numbers):
+    empty_list_a.append(int(input()))
+
+b = empty_list_a.copy()
+c = empty_list_a
+
+print(f"a == b: {empty_list_a == b}")
+print(f"a is b: {empty_list_a is b}")
+print(f"a is c: {empty_list_a is c}")
+
+new_num = int(input())
+c.append(new_num)
+
+print(f"a: {empty_list_a}")
+print(f"b: {b}")
+print(f"a == b: {empty_list_a == b}")
+

@@ -32,3 +32,12 @@
 #   
 
 # Решение
+
+number_buyers = int(input())
+empty_list = []
+for i in range(number_buyers):
+    empty_list.append(input())
+
+for s, name in enumerate(empty_list, start=1):
+    print(f"{s}. {name}")
+

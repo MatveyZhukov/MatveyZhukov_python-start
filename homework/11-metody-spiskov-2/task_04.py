@@ -32,3 +32,12 @@
 #   []
 
 # Решение
+
+number_indicators = int(input())
+empty_list = []
+
+for i in range(number_indicators):
+    empty_list.append(int(input()))
+empty_list.sort()
+
+print(empty_list)

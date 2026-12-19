@@ -30,3 +30,18 @@
 #   Сидоров: 2
 
 # Решение
+
+number_students = int(input())
+
+surnames = []
+for i in range(number_students):
+    surnames.append(input())
+
+
+grades = []
+for s in range(number_students):
+    grades.append(int(input()))
+
+for f in range(number_students):
+    print(f"{surnames[f]}: {grades[f]}")
+

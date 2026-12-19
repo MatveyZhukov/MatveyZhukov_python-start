@@ -26,3 +26,14 @@
 #   []
 
 # Решение
+
+quantity = int(input())
+empty_list = []
+for i in range(quantity):
+    empty_list.append(input())
+
+called = empty_list.pop(0)
+
+print(f"Вызван: {called}")
+print(empty_list)
+

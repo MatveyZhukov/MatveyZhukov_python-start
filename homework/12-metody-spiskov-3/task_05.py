@@ -34,3 +34,20 @@
 #   Заказы совпадают
 
 # Решение
+
+number_items = int(input())
+
+orderOne = []
+for i in range(number_items):
+    orderOne.append(input())
+
+orderTwo = []
+for s in range(number_items):
+    orderTwo.append(input())
+
+if orderOne == orderTwo:
+    print("Заказы совпадают")
+else:
+    print("Заказы разные")
+
+

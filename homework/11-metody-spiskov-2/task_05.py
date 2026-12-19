@@ -24,3 +24,16 @@
 #   []
 
 # Решение
+
+empty_list = []
+
+while True:
+    product_name = input()
+    if product_name == "конец":
+        break
+    empty_list.append(product_name)
+
+print(empty_list)
+empty_list.clear()
+print(empty_list)
+

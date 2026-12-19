@@ -32,3 +32,11 @@
 #   
 
 # Решение
+
+number_records = int(input())
+journal = []
+for i in range(number_records):
+    journal.append(input())
+
+for record in reversed(journal):
+    print(record)

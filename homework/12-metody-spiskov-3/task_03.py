@@ -25,3 +25,13 @@
 #   [70]
 
 # Решение
+
+number_circles = int(input())
+empty_list = []
+
+for i in range(number_circles):
+    empty_list.append(int(input()))
+
+empty_list.reverse()
+print(empty_list)
+

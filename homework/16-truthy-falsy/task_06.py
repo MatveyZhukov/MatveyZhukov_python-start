@@ -33,3 +33,14 @@
 #   Закончилось позиций: 0
 
 # Решение
+
+number_items = int(input())
+zero_count = 0
+
+for i in range(number_items):
+    amount = int(input())
+    if not amount:
+        zero_count += 1
+
+print(f"Закончилось позиций: {zero_count}")
+

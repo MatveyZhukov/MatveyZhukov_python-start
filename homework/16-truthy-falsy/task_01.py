@@ -29,3 +29,14 @@
 #   Очередь пуста
 
 # Решение
+
+number_clients = int(input())
+empty_list = []
+for i in range(number_clients):
+    empty_list.append(input())
+
+if empty_list:
+    print(f"Первым обслужат: {empty_list[0]}")
+else:
+    print("Очередь пуста")
+

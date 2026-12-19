@@ -24,3 +24,13 @@
 #   []
 
 # Решение
+
+number_purchases = int(input())
+empty_list = []
+for i in range(number_purchases):
+    empty_list.append(input())
+
+del empty_list[-1]
+print(empty_list)
+
+

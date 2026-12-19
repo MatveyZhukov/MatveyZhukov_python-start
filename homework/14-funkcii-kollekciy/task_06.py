@@ -27,3 +27,12 @@
 #   Депо
 
 # Решение
+
+number_stops = int(input())
+empty_list = []
+for i in range(number_stops):
+    empty_list.append(input())
+
+print(*empty_list, sep=" - ")
+print(*reversed(empty_list), sep=" - ")
+

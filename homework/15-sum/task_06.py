@@ -47,3 +47,20 @@
 #   Доставок нет
 
 # Решение
+
+number_deliveries = int(input())
+
+if number_deliveries == 0:
+    print("Доставок нет")
+else:
+    late_count = 0
+    
+    for i in range(number_deliveries):
+        delay = int(input())
+        if delay > 0:
+            late_count += 1
+
+    share = late_count / number_deliveries * 100
+    print(f"Просрочено: {share:.2f}%")
+
+
